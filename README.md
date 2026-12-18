@@ -2,7 +2,7 @@
 
 pfQuest Forever brings Shagu’s pfQuest to World of Warcraft: Forever. It adds quest pins to the world map and minimap, a quest tracker, route guidance, and a searchable in-game database.
 
-The addon is currently in public beta. This repository tracks bugs and feature requests.
+This repository tracks bugs and feature requests.
 
 - [Download pfQuest Forever on CurseForge](https://www.curseforge.com/wow/addons/pfquest-forever)
 - [Report a bug or suggest a feature](https://github.com/rivi-s/pfQuest-Forever/issues)
