@@ -2,7 +2,7 @@
 
 pfQuest Forever brings Shagu’s pfQuest to World of Warcraft: Forever. It adds quest pins to the world map and minimap, a quest tracker, route guidance, and a searchable in-game database.
 
-This repository tracks bugs and feature requests.
+This repository hosts the player guides and tracks bugs and feature requests.
 
 - [Download pfQuest Forever on CurseForge](https://www.curseforge.com/wow/addons/pfquest-forever)
 - [Report a bug or suggest a feature](https://github.com/rivi-s/pfQuest-Forever/issues)
@@ -18,6 +18,11 @@ Install pfQuest Forever through the CurseForge app to get the required QuestieDB
 - Search for quests, NPCs, objects, items, and vendors. Plot multiple results at once and save favorites.
 - See shared quest progress on map pins when Blizzard provides party data. Enable **Show Shared Party Quest Pins** under **Settings → General**.
 - Use pfQuest pins and routes with the optional OpenMap addon, including when it switches map views in combat. [OpenMap on CurseForge](https://www.curseforge.com/wow/addons/openmap)
+
+## Player guides
+
+- [Settings and controls](docs/settings-and-controls.md) covers display modes, quest filters, routes, the tracker, and the database browser.
+- [Troubleshooting and compatibility](docs/troubleshooting.md) covers missing pins, Blizzard’s Quest Objectives setting, and common addon combinations.
 
 ## In-game commands
 
@@ -37,4 +42,6 @@ If you’ve confirmed the issue is missing or incorrect quest data, report it to
 
 ## Credits
 
-Based on [Shagu’s original pfQuest](https://github.com/shagu/pfQuest), with credit to [txtsd](https://github.com/txtsd) for the Wrath client port. Quest and location data is provided by [QuestieDB](https://github.com/Questie/QuestieDB).
+- **Shagu** created the original pfQuest. **txtsd** ported it to the Wrath client. [Original pfQuest](https://github.com/shagu/pfQuest) · [txtsd](https://github.com/txtsd)
+- **Bennylavaa** contributed major map and questing features to the Turtle fork that helped shape pfQuest Forever. [Turtle fork](https://github.com/rivi-s/pfQuest-turtle)
+- **QuestieDB contributors** provide and maintain the quest and location data. [QuestieDB](https://github.com/Questie/QuestieDB)

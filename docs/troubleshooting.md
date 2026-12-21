@@ -1,0 +1,39 @@
+# Troubleshooting and compatibility
+
+## Quest pins or objective dots are missing
+
+1. Run `/db version` and check that pfQuest can read the installed **Forever** edition of QuestieDB.
+2. Open **Settings → Map**. Check **Map & Minimap Display**, the pin toggle for the affected map, and **Show Objective Dots** for that map.
+3. Check the world map’s quest filter. Use **All Quests** to include the whole log, or check the quest in Blizzard’s quest log when using **Tracked Quests**.
+4. In pfQuest **Map Options**, select **Restore Objective Dots** if you previously hid dots. If the area is unexplored, check **Hide Quest Pins in Unexplored Areas**.
+5. For a missing available quest, check **Settings → Starters**, the map’s **Level Range**, and whether you’ve hidden the starter. Try searching for the quest by name in `/db show` to see which locations are recorded.
+
+Dungeon navigation depends on the map and position data the Forever client exposes. Some instance maps can display a map image while pfQuest lacks the player position it needs for nearby pins or routes.
+
+## Blizzard quest pins stay hidden in Mixed or Blizzard mode
+
+Open Blizzard’s world map options and check **Quest Objectives**. Older pfQuest builds could leave this setting off. In pfQuest Forever 1.2.3, selecting **Mixed** or **Blizzard** while it is off offers **Turn On** or **Keep Off**. Choose **Turn On** to restore the native pins.
+
+## Using other UI addons
+
+### OpenMap
+
+pfQuest can draw pins and routes on OpenMap’s stitched world map, including its alternate combat view. If you use **Blizzard Waypoints**, setting a waypoint may have to wait until combat ends. [OpenMap on CurseForge](https://www.curseforge.com/wow/addons/openmap)
+
+### shupaz ForeverQuestLog
+
+Look for the **pfQuest** dropdown beside Search. **Shift-drag** moves it and **right-click** resets it. When shupaz replaces Blizzard’s map quest log, **Show Map** from the tracker quest popup opens the compact map beside the shupaz log. Enable **Show Database IDs** in pfQuest’s **General** settings to see quest IDs in shupaz quest-row tooltips.
+
+### EllesmereUI
+
+Use one custom tracker at a time. To keep the pfQuest tracker, turn off **Enable EUI Quest Tracker** in EllesmereUI. To use EllesmereUI’s tracker with pfQuest’s map features, set pfQuest’s **Tracker Display** to **Blizzard**.
+
+If a minimap drawer gets in the way of the pfQuest shortcut menu, `/db config` opens settings and `/db show` opens the database directly.
+
+## Report an issue
+
+Include the output of `/db version`, the addon versions involved, what you expected, and the shortest steps that reproduce it. For a map issue, include the quest name or ID, the zone and coordinates if available, the display mode, and whether it happens in combat. Screenshots and Lua errors help when available. [pfQuest Forever issues](https://github.com/rivi-s/pfQuest-Forever/issues)
+
+When you’ve confirmed missing or incorrect QuestieDB data, include the quest, NPC, or object ID and the expected location in a QuestieDB report. [QuestieDB issues](https://github.com/Questie/QuestieDB/issues)
+
+[Back to the README](../README.md) · [Settings and controls](settings-and-controls.md)
