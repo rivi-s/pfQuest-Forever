@@ -20,7 +20,9 @@ Use the quest filter on the world map.
 - **All Quests** shows the full accepted quest log in the pfQuest tracker and plots available locations for those quests on the map. This works even when the quest log’s watch list is full.
 - **Current Zone Only** limits the map display to the current zone. Click a quest in the pfQuest tracker to focus it.
 
-Open a quest’s details and use the **pfQuest** dropdown for **Show on Map**, **Focus Quest**, or **Hide/Show Objective Dots**. You can open the standalone quest details by right-clicking the quest in the pfQuest tracker. **Shift-drag** the dropdown to move it and **right-click** it to reset its position.
+Use **Show**, **Hide**, **Clean**, and **Reset** in the quest details in Blizzard, shupaz, or Kerzo. Turn off **Use Classic Quest Log Buttons** under **Settings → General** to use the dropdown there. **Show Quest Log Controls** turns the controls on or off.
+
+Right-click a quest in the pfQuest tracker to open its quest popup. The popup uses the **pfQuest** dropdown, with actions including **Show on Map**, **Focus Quest**, and **Hide/Show Objective Dots**. **Shift-drag** the dropdown to move it and **right-click** it to reset its position.
 
 To restore dots you hid earlier, open the pfQuest **Map Options** dropdown and choose **Restore Objective Dots**. It preserves your custom dot colors. Hidden available quest starters have a separate restore option.
 
@@ -29,10 +31,12 @@ To restore dots you hid earlier, open the pfQuest **Map Options** dropdown and c
 - Use **Settings → Map** to enable world map or minimap pins, adjust objective dot sizes, and choose whether to hide quest pins in unexplored areas.
 - Use **Settings → Starters** to enable **Show Available Quest Starters**, choose starter types, and set the level filter. On the map’s **Level Range** dropdown, select one difficulty color and use the arrow to switch between **And Higher** and **And Lower**. Select two colors to show the range between them.
 - Under **Settings → Routes**, turn on **Show Quest Route**. Enable **Show Route on Minimap** or **Show Navigation Arrow** for the views you want, then choose which quest stops to include.
+- With **OpenMap MiniMap 2.2.2 or later**, keep **Other Addons’ Icons** enabled in OpenMap MiniMap. The extended view shows pfQuest pins and tooltips for your current zone, including enabled database categories and plotted searches. The painted route is a gold line to the same destination as the normal dotted route. [OpenMap MiniMap compatibility](troubleshooting.md#openmap-minimap)
 - Under **Settings → General**, enable **Show Shared Party Quest Pins** to see party progress where Blizzard provides it. **Show Party Pins for Quests You Don’t Have** can show objectives learned from a party member’s target or a tooltip you hover. These pins can linger briefly after a target changes.
 
 ## Tracker, recipes, and database
 
+- Enable **Settings → Tracker → Hide Quests in Collapsed Quest Log Sections** to hide those rows from the pfQuest tracker. Expanding a section brings them back. Quest watches and map pins stay active. The tracker follows the log where you last changed a section, and each quest log keeps its own collapsed sections.
 - Track a recipe from your profession window, then open **Recipes** in the pfQuest tracker. **Right-click** a recipe to open it or **Shift-right-click** to untrack it.
 - Type `/db show` to search for quests, NPCs, objects, items, and vendors. Click a result to plot it. **Alt-click** to focus the map, **Shift-click** to link a supported result in chat, and **right-click** an item result to inspect it.
 - **Alt-Shift-click** a rare mob pin to open **Known Drops**. To use this shortcut on ordinary NPC search pins, enable **Known Drops on NPC Search Pins** under **Settings → Loot**. Drop rates labeled **Classic estimate** come from Classic data.

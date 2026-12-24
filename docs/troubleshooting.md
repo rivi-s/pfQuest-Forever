@@ -12,7 +12,7 @@ Dungeon navigation depends on the map and position data the Forever client expos
 
 ## Blizzard quest pins stay hidden in Mixed or Blizzard mode
 
-Open Blizzard’s world map options and check **Quest Objectives**. Older pfQuest builds could leave this setting off. In pfQuest Forever 1.2.3, selecting **Mixed** or **Blizzard** while it is off offers **Turn On** or **Keep Off**. Choose **Turn On** to restore the native pins.
+Open Blizzard’s world map options and check **Quest Objectives**. Older pfQuest builds could leave this setting off. Selecting **Mixed** or **Blizzard** while it is off offers **Turn On** or **Keep Off**. Choose **Turn On** to restore the native pins.
 
 ## Using other UI addons
 
@@ -20,9 +20,19 @@ Open Blizzard’s world map options and check **Quest Objectives**. Older pfQues
 
 pfQuest can draw pins and routes on OpenMap’s stitched world map, including its alternate combat view. If you use **Blizzard Waypoints**, setting a waypoint may have to wait until combat ends. [OpenMap on CurseForge](https://www.curseforge.com/wow/addons/openmap)
 
+### OpenMap MiniMap
+
+Extended zoom integration works automatically with **OpenMap MiniMap 2.2.2 or later**. If pfQuest pins are missing at extended zoom, enable **Other Addons’ Icons** in OpenMap MiniMap, then check pfQuest’s minimap pin and category settings. The painted view shows pfQuest pins for your current zone. To report an issue, include the OpenMap MiniMap version and whether the pin appears at normal zoom. [OpenMap MiniMap on CurseForge](https://www.curseforge.com/wow/addons/openmap-minimap-the-openmap-companion)
+
+OpenMap MiniMap’s built-in QuestieDB icons are optional. You can use them alongside pfQuest or turn off individual built-in categories if icons overlap. Keep **Other Addons’ Icons** enabled for pfQuest.
+
 ### shupaz ForeverQuestLog
 
-Look for the **pfQuest** dropdown beside Search. **Shift-drag** moves it and **right-click** resets it. When shupaz replaces Blizzard’s map quest log, **Show Map** from the tracker quest popup opens the compact map beside the shupaz log. Enable **Show Database IDs** in pfQuest’s **General** settings to see quest IDs in shupaz quest-row tooltips.
+Quest details use the classic **Show**, **Hide**, **Clean**, and **Reset** buttons by default. If you select the optional dropdown, look beside Search. **Shift-drag** moves it and **right-click** resets it. When shupaz replaces Blizzard’s map quest log, **Show Map** from the tracker quest popup opens the compact map beside the shupaz log. Enable **Show Database IDs** in pfQuest’s **General** settings to see quest IDs in shupaz quest-row tooltips.
+
+### Kerzo Classic Quest Log
+
+Kerzo supports the classic buttons and the optional dropdown. Right-click the dropdown to reset it to the toolbar above the quest text. If you use pfQuest’s optional collapsed-section filter, the tracker follows the log where you last changed a section. Opening or closing the Blizzard map keeps that choice. Each log keeps its own collapsed sections.
 
 ### EllesmereUI
 
