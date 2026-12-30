@@ -10,6 +10,10 @@
 
 Dungeon navigation depends on the map and position data the Forever client exposes. Some instance maps can display a map image while pfQuest lacks the player position it needs for nearby pins or routes.
 
+If the arrow says **Dungeon area**, it is using a Blizzard location because pfQuest has no recorded objective point for that quest. For example, *Mythology of the Titans* can point to the Scarlet Monastery grounds. The arrow can still guide you to the area while the map has no objective dot from pfQuest.
+
+Quest objective dots can disappear when the objective is finished. To check recorded spawns separately, plot the creature in `/db show` or use its NPC ID. In Shen’dralas, `/db unit 11561` plots Undead Ravagers on the minimap near their recorded spawn points, even after you finish *Down the Scarlet Path*.
+
 ## Blizzard quest pins stay hidden in Mixed or Blizzard mode
 
 Open Blizzard’s world map options and check **Quest Objectives**. Older pfQuest builds could leave this setting off. Selecting **Mixed** or **Blizzard** while it is off offers **Turn On** or **Keep Off**. Choose **Turn On** to restore the native pins.
@@ -33,6 +37,10 @@ Quest details use the classic **Show**, **Hide**, **Clean**, and **Reset** butto
 ### Kerzo Classic Quest Log
 
 Kerzo supports the classic buttons and the optional dropdown. Right-click the dropdown to reset it to the toolbar above the quest text. If you use pfQuest’s optional collapsed-section filter, the tracker follows the log where you last changed a section. Opening or closing the Blizzard map keeps that choice. Each log keeps its own collapsed sections.
+
+## Quest Chain Browser is missing
+
+Check **Settings → General → Enable Quest Chain Browser**. If the world-map tab works and the quest log shortcut is missing, also check **Show Quest Chain Shortcuts in Quest Log Rows**. You can open a quest directly by ID with `/db chain 783`. Saved browser pins return when you re-enable the browser.
 
 ### EllesmereUI
 

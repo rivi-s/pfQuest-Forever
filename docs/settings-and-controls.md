@@ -26,17 +26,32 @@ Right-click a quest in the pfQuest tracker to open its quest popup. The popup us
 
 To restore dots you hid earlier, open the pfQuest **Map Options** dropdown and choose **Restore Objective Dots**. It preserves your custom dot colors. Hidden available quest starters have a separate restore option.
 
+## Browse quest chains and zones
+
+- Select a quest and click the arrow tab on the world map or use the **Chain** shortcut in your quest log. `/db chain 783` opens a chain by quest ID. The browser docks beside the map when it fits and floats when space is tight.
+- **Chain** shows prerequisites, follow-ups, and completion status. Expand a branch to see more steps and hover a quest for its description and objectives.
+- **Zone** groups quests into chains, puts chains you can act on first, and dims completed branches. Use **Settings → Starters → Zone Quest Browser** to filter by class, race, profession requirements, or season.
+- Click **Plot** to save a quest’s pins on the map. You can plot several quests, and their pins stay after `/reload`. Click **Unpin** to remove one. **Ctrl-click** a quest to plot an unmet prerequisite.
+- Under **Settings → General**, turn off **Show Quest Chain Shortcuts in Quest Log Rows** to hide those shortcuts. **Enable Quest Chain Browser** controls the whole browser and its pins. Re-enabling it restores your saved plots.
+
 ## Adjust pins and routes
 
 - Use **Settings → Map** to enable world map or minimap pins, adjust objective dot sizes, and choose whether to hide quest pins in unexplored areas.
 - Use **Settings → Starters** to enable **Show Available Quest Starters**, choose starter types, and set the level filter. On the map’s **Level Range** dropdown, select one difficulty color and use the arrow to switch between **And Higher** and **And Lower**. Select two colors to show the range between them.
 - Under **Settings → Routes**, turn on **Show Quest Route**. Enable **Show Route on Minimap** or **Show Navigation Arrow** for the views you want, then choose which quest stops to include.
+- When an active quest has no pfQuest objective locations, the navigation arrow can use a location from Blizzard when available. A **Dungeon area** destination can mark the grounds around a dungeon. This fallback is for the arrow only.
+- Enable **Settings → Routes → Show Corpse Arrow While a Ghost** to navigate to your corpse. It works with the default Blizzard UI. After resurrection, the arrow resumes quest navigation if enabled.
 - With **OpenMap MiniMap 2.2.2 or later**, keep **Other Addons’ Icons** enabled in OpenMap MiniMap. The extended view shows pfQuest pins and tooltips for your current zone, including enabled database categories and plotted searches. The painted route is a gold line to the same destination as the normal dotted route. [OpenMap MiniMap compatibility](troubleshooting.md#openmap-minimap)
 - Under **Settings → General**, enable **Show Shared Party Quest Pins** to see party progress where Blizzard provides it. **Show Party Pins for Quests You Don’t Have** can show objectives learned from a party member’s target or a tooltip you hover. These pins can linger briefly after a target changes.
 
-## Tracker, recipes, and database
+## Tracker, automation, and party chat
 
-- Enable **Settings → Tracker → Hide Quests in Collapsed Quest Log Sections** to hide those rows from the pfQuest tracker. Expanding a section brings them back. Quest watches and map pins stay active. The tracker follows the log where you last changed a section, and each quest log keeps its own collapsed sections.
+- Enable **Settings → Tracker → Hide Quests in Collapsed Quest Log Sections** to hide those rows from the pfQuest tracker. Expanding a section brings them back. Quest watches and map pins stay active. The tracker follows the log where you last changed a section, and each log keeps its own collapsed sections. Blizzard’s automatic zone changes preserve your manual choices.
+- Under **Settings → Tracker**, opt in separately to **Automatically Accept Quests** and **Automatically Turn In Quests**. Hold **Shift** when opening a quest dialog to bypass either option. Choose your quest when the NPC offers other interactions. World-object offers, repeatable quests, quests with gold costs, and reward choices stay manual.
+- Under **Settings → Tracker → Party Chat Announcements**, opt in separately to ready turn-ins, finished objectives, and remaining objectives. Finished objective messages can link items when available.
+
+## Recipes and database
+
 - Track a recipe from your profession window, then open **Recipes** in the pfQuest tracker. **Right-click** a recipe to open it or **Shift-right-click** to untrack it.
 - Type `/db show` to search for quests, NPCs, objects, items, and vendors. Click a result to plot it. **Alt-click** to focus the map, **Shift-click** to link a supported result in chat, and **right-click** an item result to inspect it.
 - **Alt-Shift-click** a rare mob pin to open **Known Drops**. To use this shortcut on ordinary NPC search pins, enable **Known Drops on NPC Search Pins** under **Settings → Loot**. Drop rates labeled **Classic estimate** come from Classic data.
