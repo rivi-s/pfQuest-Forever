@@ -18,6 +18,18 @@ Quest objective dots can disappear when the objective is finished. To check reco
 
 Open Blizzard’s world map options and check **Quest Objectives**. Older pfQuest builds could leave this setting off. Selecting **Mixed** or **Blizzard** while it is off offers **Turn On** or **Keep Off**. Choose **Turn On** to restore the native pins.
 
+## Quest Chain Browser is missing
+
+Check **Settings → General → Enable Quest Chain Browser**. If the world-map tab works and the quest log shortcut is missing, also check **Show Quest Chain Shortcuts in Quest Log Rows**. You can open a quest directly by ID with `/db chain 783`. Saved browser pins return when you re-enable the browser.
+
+## Creature loot preview is missing
+
+Check **Show Drops on Creature Tooltips** under **Settings → Loot**, then check the minimum rate and the switches for unknown rates and Classic estimates. The first hover may take a moment while pfQuest indexes QuestieDB drops. In some dungeons, Forever withholds the creature ID from addons even out of combat, so the hover preview can be missing for a creature whose drops are recorded. Look it up in the database and use **Known Drops** from an available NPC search pin.
+
+## A keybinding is missing or still active
+
+Look for **pfQuest Forever** under **Options → Game → Keybindings**. If you just updated the addon, run `/reload` and reopen Options. Check **Current Binding** in **Settings → Advanced → Keybindings** to see both WoW and custom assignments. To remove a single action’s assignments, press **Clear** outside combat. **Reset Custom Keybindings** clears only the custom combos. Test action shortcuts with the chat box closed and while out of combat.
+
 ## Using other UI addons
 
 ### OpenMap
@@ -37,10 +49,6 @@ Quest details use the classic **Show**, **Hide**, **Clean**, and **Reset** butto
 ### Kerzo Classic Quest Log
 
 Kerzo supports the classic buttons and the optional dropdown. Right-click the dropdown to reset it to the toolbar above the quest text. If you use pfQuest’s optional collapsed-section filter, the tracker follows the log where you last changed a section. Opening or closing the Blizzard map keeps that choice. Each log keeps its own collapsed sections.
-
-## Quest Chain Browser is missing
-
-Check **Settings → General → Enable Quest Chain Browser**. If the world-map tab works and the quest log shortcut is missing, also check **Show Quest Chain Shortcuts in Quest Log Rows**. You can open a quest directly by ID with `/db chain 783`. Saved browser pins return when you re-enable the browser.
 
 ### EllesmereUI
 
